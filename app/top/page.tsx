@@ -8,6 +8,9 @@ export const metadata: Metadata = {
   description: 'The most loved Harry Potter stories created by our community.',
 }
 
+// Rendered at request time — depends on runtime env + live data, not buildable statically.
+export const dynamic = 'force-dynamic'
+
 const D = {
   display: 'var(--font-display), Georgia, serif',
   body: 'var(--font-body), system-ui, sans-serif',
