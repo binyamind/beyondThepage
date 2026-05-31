@@ -14,7 +14,7 @@ export function buildPrompt(
 
 "${scenario}"${twist}
 
-Write an immersive, richly detailed Harry Potter story chapter of approximately 2,500–3,000 words based on this scenario. This should read like ¾ of a full Harry Potter chapter — with scene-setting, dialogue, atmosphere, and character development in J.K. Rowling's narrative style.
+Write a tight, immersive Harry Potter story scene of approximately 700–900 words based on this scenario — a vivid vignette with scene-setting, dialogue, and atmosphere in J.K. Rowling's narrative style. Keep it focused and fast-moving.
 
 The story should:
 - Begin with a compelling chapter title on the first line, formatted as: # Chapter Title

@@ -155,7 +155,7 @@ export async function POST(request: NextRequest) {
     const result = await generateText({
       model: anthropic(AI_MODEL),
       messages: [{ role: 'user', content: finalPromptSent }],
-      maxOutputTokens: 4096,
+      maxOutputTokens: 1800,
     });
     aiText = result.text;
     usage = result.usage;
