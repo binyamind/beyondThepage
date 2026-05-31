@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__plugin_playwright_playwright__browser_click",
+      "mcp__plugin_playwright_playwright__browser_console_messages",
+      "Bash(npm run:*)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:3000)",
+      "mcp__plugin_playwright_playwright__browser_wait_for",
+      "Bash(ls /Users/binyamindeutsch/beyondThePage/.env*)",
+      "mcp__plugin_playwright_playwright__browser_evaluate",
+      "Bash(npm install:*)",
+      "Bash(node -e \"const {generateText} = require\\(''''ai''''\\); console.log\\(typeof generateText\\)\")",
+      "Bash(npm test:*)"
+    ]
+  },
+  "enabledPlugins": {
+    "supabase@claude-plugins-official": true
+  }
+}
